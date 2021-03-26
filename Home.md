@@ -58,9 +58,11 @@ Steps:-
 3.Look over your changes in the diffs on the Compare page, make sure they’re what you want to submit.
 ![](https://guides.github.com/activities/hello-world/diff.png)
 4.	When you’re satisfied that these are the changes you want to submit, click the big green Create Pull Request button.
-![4.	Give your pull request a title and write a brief description of your changes.](https://guides.github.com/activities/hello-world/pr-form.png)
+![](https://guides.github.com/activities/hello-world/create-pr.png)
 5.	Give your pull request a title and write a brief description of your changes.
-6.	When you’re done with your message, click Create pull request!
+![](https://guides.github.com/activities/hello-world/pr-form.png)
+
+When you’re done with your message, click Create pull request!
 
 Step 5. Merge your Pull Request
 
