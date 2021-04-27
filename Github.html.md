@@ -8,7 +8,7 @@
 
 </p>
 <br>
-<h3>GitHub for Windows</h3>
+<h2>GitHub for Windows</h2>
 <a href="htps://windows.github.com">htps://windows.github.com</a>
 <p>For Linux and Solaris platforms, the latest release is available on the official Git web site.</p>
 <p>Git for All Platforms</p>
@@ -29,3 +29,23 @@
 <p>4. Select Initialize this repository with a README.</p>
 <img src="https://guides.github.com/activities/hello-world/create-new-repo.png">
 <p>Click Create repository.</p>
+
+ <h2>Step 2. Create a Branch</h2>
+<p>
+Branching is the way to work on different versions of a repository at one time.
+By default your repository has one branch named main which is considered to be the definitive branch. We use branches to experiment and make edits before committing them to main.
+When you create a branch off the main branch, you’re making a copy, or snapshot, of main as it was at that point in time. If someone else made changes to the main branch while you were working on your branch, you could pull in those updates.
+</p>
+This diagram shows:
+<p>•	The main branch</p>
+<p>•	A new branch called feature (because we’re doing ‘feature work’ on this branch)</p>
+![](https://guides.github.com/activities/hello-world/branching.png)
+Here at GitHub, we use branches for keeping bug fixes and feature work separate from our main (production) branch. When a change is ready, they merge their branch into main.
+
+*To create a new branch*
+1.	Go to your new repository hello-world.
+2.	Click the drop down at the top of the file list that says branch: main.
+3.	Type a branch name, readme-edits, into the new branch text box.
+4.	Select the blue Create branch box or hit “Enter” on your keyboard.
+![](https://guides.github.com/activities/hello-world/readme-edits.gif) 
+Now you have two branches, main and readme-edits. They look exactly the same, but not for long! Next we’ll add our changes to the new branch.
