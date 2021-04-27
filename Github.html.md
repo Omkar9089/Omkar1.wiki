@@ -4,8 +4,6 @@
     It lets you and others work together on projects from anywhere. 
     You’ll create your own repository and learn GitHub’s Pull Request workflow, a popular way to create and review code. 
     INSTALLATION & GUIS With platform specific installers for Git, GitHub also provides the ease of staying up-to-date with the latest releases of the command line tool while providing a graphical user interface for day-to-day interaction, review, and repository synchronization.
-
-
 </p>
 <br>
 <h2>GitHub for Windows</h2>
@@ -39,13 +37,14 @@ When you create a branch off the main branch, you’re making a copy, or snapsho
 This diagram shows:
 <p>•	The main branch</p>
 <p>•	A new branch called feature (because we’re doing ‘feature work’ on this branch)</p>
-![](https://guides.github.com/activities/hello-world/branching.png)
+<img src="https://guides.github.com/activities/hello-world/branching.png">
 Here at GitHub, we use branches for keeping bug fixes and feature work separate from our main (production) branch. When a change is ready, they merge their branch into main.
 
 *To create a new branch*
-1.	Go to your new repository hello-world.
-2.	Click the drop down at the top of the file list that says branch: main.
-3.	Type a branch name, readme-edits, into the new branch text box.
-4.	Select the blue Create branch box or hit “Enter” on your keyboard.
-![](https://guides.github.com/activities/hello-world/readme-edits.gif) 
+<p>1.	Go to your new repository hello-world.</p>
+<p>2.	Click the drop down at the top of the file list that says branch: main.</p>
+<P>3.	Type a branch name, readme-edits, into the new branch text box.</p>
+<p>4.	Select the blue Create branch box or hit “Enter” on your keyboard.</p>
+<img src="https://guides.github.com/activities/hello-world/readme-edits.gif">
+
 Now you have two branches, main and readme-edits. They look exactly the same, but not for long! Next we’ll add our changes to the new branch.
