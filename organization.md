@@ -35,18 +35,23 @@ You can invite anyone to become a member of your organization using their GitHub
 Organization owners can invite users to join an organization.
 
 1. In the top right corner of GitHub, click your profile photo, then click Your profile.
+
 ![](https://docs.github.com/assets/images/help/profile/top_right_avatar.png)
 
 2. In the top right corner of GitHub, click your profile photo, then click Your organizations.
+
 ![](https://docs.github.com/assets/images/help/profile/your-organizations.png)
 
 3. Under your organization name, click  People.
+
 ![](https://docs.github.com/assets/images/help/organizations/organization-people-tab.png)
 
 4.On the People tab, click Invite member.Type the username, full name, or email address of the person you want to invite and click Invite.
+
 ![](https://docs.github.com/assets/images/help/organizations/org-invite-modal.png)
 
 5. If the person you're inviting has never been a member of the organization or if you cleared their privileges, choose a role for the user.
+
 ![](https://docs.github.com/assets/images/help/organizations/choose-new-member-role.png)
 
 6. Click Send invitation.
